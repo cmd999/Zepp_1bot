@@ -1,4 +1,4 @@
-# Zepp Sport Robot - 基于 Zepp 平台的运动数据 API 与 GitHub Actions 实现的每日自动增长步数程序
+# Zepp bot - 基于 Zepp 平台的运动数据 API 与 GitHub Actions 实现的每日自动增长步数程序
 
 
 ## ❓ 未明确的问题
